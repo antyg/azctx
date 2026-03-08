@@ -1,0 +1,35 @@
+# Azure CLI runtime and secret files
+# Scripts and docs are tracked; all per-context data is ignored.
+# Users bootstrap their own contexts with 'azctx new <name>'.
+
+# Per-context config (contains tenant IDs, subscription IDs, user identity)
+*/config
+
+# Token caches (secrets — MSAL auth tokens and refresh tokens)
+*/msal_token_cache*
+*/msal_http_cache*
+*/service_principal_entries*
+
+# Runtime state (per-context)
+*/azureProfile.json
+*/az.sess
+*/az.json
+*/az_survey.json
+*/clouds.config
+*/versionCheck.json
+*/bicepVersionCheck.json
+*/commandIndex.json
+*/extensionCommandTree.json
+
+# Runtime directories (per-context)
+*/commands/
+*/logs/
+*/telemetry/
+*/cliextensions/
+*/bin/
+
+# Binary blobs
+*.bin
+
+# VS Code Azure extension state
+*/ms-azuretools.*
